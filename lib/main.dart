@@ -1,22 +1,33 @@
 import 'package:flutter/material.dart';
-import 'screens/home_page.dart';
+import 'package:provider/provider.dart';
+
+import 'providers/product_provider.dart';
+import 'screens/splash_screen.dart';
+import 'utils/app_theme.dart';
+import 'routes/app_routes.dart';
 
 void main() {
-  runApp(MyApp());
+  runApp(const SmartStockApp());
 }
 
-class MyApp extends StatelessWidget {
+class SmartStockApp extends StatelessWidget {
+  const SmartStockApp({super.key});
+
   @override
   Widget build(BuildContext context) {
-    return MaterialApp(
-      debugShowCheckedModeBanner: false,
-      title: 'Gym Pro',
-      theme: ThemeData.dark().copyWith(
-        colorScheme: ColorScheme.dark(
-          primary: Colors.purpleAccent,
+    return MultiProvider(
+      providers: [
+        ChangeNotifierProvider(
+          create: (_) => ProductProvider(),
         ),
+      ],
+      child: MaterialApp(
+        debugShowCheckedModeBanner: false,
+        title: 'SmartStock',
+        theme: AppTheme.lightTheme,
+        initialRoute: AppRoutes.splash,
+        routes: AppRoutes.routes,
       ),
-      home: HomePage(),
     );
   }
 }

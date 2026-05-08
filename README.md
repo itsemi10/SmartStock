@@ -1,66 +1,233 @@
-💪 Gym Routine App (Flutter)
+# 📦 SmartStock
 
-Aplicación móvil desarrollada en Flutter para gestionar rutinas de gimnasio de forma sencilla, visual y eficiente.
+Sistema inteligente de inventario desarrollado con Flutter para pequeños negocios.
 
-📌 Descripción
+SmartStock es una aplicación moderna diseñada para facilitar la administración de inventario, mejorar el control de productos y optimizar la organización de pequeños comercios mediante herramientas visuales e inteligentes.
 
-Esta aplicación permite a los usuarios crear y organizar sus rutinas de entrenamiento por días, agregar ejercicios con detalles específicos como series, repeticiones y peso, así como llevar un seguimiento del progreso.
+La aplicación fue desarrollada utilizando Flutter y diversas librerías modernas del ecosistema móvil para ofrecer una experiencia fluida, rápida y visualmente atractiva.
 
-El objetivo del proyecto es simular una app real de gimnasio, enfocándose en la experiencia del usuario, la organización del código y la implementación de funcionalidades útiles.
+---
 
-🚀 Características
-📅 Creación de rutinas por día de la semana
-🏋️ Gestión de ejercicios
-📊 Barra de progreso de rutina
-✅ Marcar ejercicios como completados
-⏱️ Temporizador de descanso (60 segundos)
-🧠 Notas personalizadas por ejercicio
-💪 Registro de series, repeticiones y peso
-🎨 Interfaz moderna con tema oscuro y tonos morados
+# ✨ Características Principales
 
-🛠️ Tecnologías utilizadas
-Flutter
-Dart
-Material Design
+✅ Dashboard inteligente e interactivo  
+✅ Gestión completa de productos  
+✅ Edición y eliminación de productos  
+✅ Sistema de búsqueda en tiempo real  
+✅ Control inteligente de stock bajo  
+✅ Organización por categorías  
+✅ Interfaz moderna y responsiva  
+✅ Navegación fluida entre pantallas  
+✅ Arquitectura escalable y organizada  
+✅ Manejo de estado con Provider  
+✅ Integración con cámara del dispositivo  
+✅ Selección de imágenes desde galería  
+✅ Animaciones modernas y dinámicas  
+✅ Preparado para autenticación biométrica  
+✅ Código modular y reutilizable
 
-📦 Instalación
-Clona el repositorio:
-git clone https://github.com/itsemi10/gym_app_flutter.git
-Entra al proyecto:
-cd gym_app_flutter
-Instala dependencias:
-flutter pub get
-Ejecuta la app:
-flutter run
+---
 
-📱 Uso
-Crea una nueva rutina seleccionando el día
-Agrega ejercicios con sus detalles
-Marca los ejercicios completados
-Usa el temporizador de descanso entre ejercicios
-Visualiza tu progreso en tiempo real
+# 🧠 Problema que Resuelve
 
-📁 Estructura del proyecto
+Muchos pequeños negocios administran su inventario manualmente o mediante herramientas poco intuitivas, lo que puede ocasionar:
+
+- Pérdida de productos
+- Errores en existencias
+- Falta de control del inventario
+- Mala organización
+- Dificultad para visualizar estadísticas
+
+SmartStock busca resolver este problema mediante una aplicación intuitiva que centraliza la gestión del inventario en una sola plataforma.
+
+---
+
+# 🛠️ Tecnologías Utilizadas
+
+La aplicación fue desarrollada utilizando las siguientes tecnologías y paquetes:
+
+| Tecnología | Uso |
+|---|---|
+| Flutter | Desarrollo multiplataforma |
+| Dart | Lenguaje principal |
+| Provider | Gestión de estado |
+| Google Fonts | Tipografías modernas |
+| Flutter SVG | Renderizado de iconos SVG |
+| Animations | Animaciones prediseñadas |
+| Image Picker | Selección de imágenes |
+| Camera | Acceso a cámara |
+| Local Auth | Autenticación biométrica |
+| URL Launcher | Apertura de enlaces |
+| WebView Flutter | Navegación web integrada |
+
+---
+
+# 📂 Arquitectura del Proyecto
+
+```bash
 lib/
-├── Models/
-├── Screens/
-├── Widgets/
+│
+├── models/          # Modelos de datos
+├── providers/       # Manejo de estado
+├── routes/          # Navegación
+├── screens/         # Pantallas principales
+├── services/        # Servicios y lógica
+├── utils/           # Utilidades y temas
+├── widgets/         # Widgets reutilizables
+│
 └── main.dart
+```
 
-🧠 Aprendizajes
-Manejo de estado con setState
-Organización de proyectos en Flutter
-Creación de interfaces modernas
-Uso de formularios y navegación
+---
 
-🚧 Futuras mejoras
-💾 Guardado de datos (SQLite o SharedPreferences)
-✏️ Edición de ejercicios
-🔐 Sistema de usuario (login)
-☁️ Sincronización en la nube
+# 📦 Dependencias Principales
 
-👨‍💻 Autor
-Desarrollado por Emiliano Hernández Rivera
+```yaml
+provider:
+google_fonts:
+flutter_svg:
+image_picker:
+camera:
+local_auth:
+animations:
+webview_flutter:
+url_launcher:
+shared_preferences:
+```
 
-📄 Licencia
-Este proyecto es de uso educativo.
+---
+
+# 🚀 Instalación
+
+## 1️⃣ Clonar repositorio
+
+```bash
+git clone https://github.com/TU-USUARIO/smartstock.git
+```
+
+---
+
+## 2️⃣ Entrar al proyecto
+
+```bash
+cd smartstock
+```
+
+---
+
+## 3️⃣ Instalar dependencias
+
+```bash
+flutter pub get
+```
+
+---
+
+## 4️⃣ Ejecutar aplicación
+
+```bash
+flutter run
+```
+
+---
+
+# 📈 Funcionalidades Inteligentes
+
+## ⚠️ Detección automática de stock bajo
+
+Los productos con pocas existencias son resaltados automáticamente para facilitar el control del inventario.
+
+---
+
+## 🔎 Búsqueda dinámica
+
+Permite encontrar productos rápidamente mediante búsqueda en tiempo real.
+
+---
+
+## 🧠 Dashboard dinámico
+
+Visualización instantánea de:
+- Total de productos
+- Productos con stock bajo
+- Valor total del inventario
+- Categorías disponibles
+
+---
+
+## 📷 Gestión visual de productos
+
+La aplicación permite agregar imágenes utilizando:
+- Cámara del dispositivo
+- Galería del teléfono
+
+---
+
+# 🎨 Diseño e Interfaz
+
+SmartStock utiliza un diseño moderno inspirado en aplicaciones empresariales actuales.
+
+Características visuales:
+- Material Design 3
+- Diseño responsive
+- Tarjetas dinámicas
+- Colores modernos
+- Sombras suaves
+- Componentes reutilizables
+- Animaciones fluidas
+
+---
+
+# 🔐 Seguridad
+
+La aplicación se encuentra preparada para integrar:
+- Inicio de sesión
+- Autenticación biométrica
+- Protección local de acceso
+
+---
+
+# 📱 Compatibilidad
+
+SmartStock puede ejecutarse en:
+
+- Android
+- iOS
+- Web (adaptable)
+
+---
+
+# 📌 Estado del Proyecto
+
+✅ Proyecto funcional  
+✅ Interfaz terminada  
+✅ CRUD completo de productos  
+✅ Navegación funcional  
+✅ Arquitectura organizada  
+🚧 Mejoras futuras planeadas
+
+---
+
+# 🔮 Mejoras Futuras
+
+- Persistencia de datos
+- Integración con Firebase
+- Escaneo de códigos QR
+- Estadísticas avanzadas
+- Modo oscuro
+- Sincronización en la nube
+- Exportación de reportes
+
+---
+
+# 👨‍💻 Desarrollador
+
+## Emiliano Hernández Rivera
+
+Proyecto desarrollado como aplicación de gestión de inventario utilizando Flutter como parte de aprendizaje y desarrollo de aplicaciones móviles modernas.
+
+---
+
+# 📄 Licencia
+
+Este proyecto fue desarrollado únicamente con fines educativos y académicos.
